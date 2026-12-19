@@ -1,0 +1,11 @@
+id,question,expected_answer_in_test_set,study_plan_text_says,issue
+1,ما هو المتطلب السابق لمساق التعلم العميق؟,مساق تعلم الآلة (232ب.ع),مختبر تعلم الآلات (ع.ب232) - سابق دراسة,course NAME wrong (code 232 is the Machine Learning LAB)
+2,What is the prerequisite for Big Data (البيانات الكبيرة)?,Data Structures (ع 221ب),أساسيات قواعد البيانات (ع أ221ع ب) - سابق دراسة,WRONG course (Database Fundamentals); contradicts Q10
+4,Can I take Deep Learning and Big Data in the same semester?,Yes; Big Data requires Data Structures and Deep Learning requires Machine Learning. No conflict.,Big Data <- Database Fundamentals; Deep Learning <- Machine Learning Lab,"conclusion (yes) holds, reasons wrong"
+6,What is the prerequisite for the Machine Learning Lab?,Machine Learning (232ب.ع),تعلم الآلات (ع.ب230) - متزامن (concurrent),wrong code; relation is CONCURRENT not prior study
+18,هل مساق مهارات الاتصال إجباري؟,نعم، هو متطلب جامعة إجباري.,مهارات الإتصال وأخلاقيات المهنة is under كلية إجباري (college),level wrong (college not university requirement)
+21,ما هو المتطلب السابق لمساق حوكمة البيانات؟,لا يوجد متطلب سابق.,مختبر تعلم الآلات (ع.ب232) - سابق دراسة,plan lists a prerequisite (verify in the PDF: row order in the extracted text)
+23,What is the prerequisite for Image Processing?,None listed.,مختبر تعلم الآلات (ع.ب232) - سابق دراسة,plan lists a prerequisite
+25,What is the prerequisite for the Machine Learning course?,Linear Algebra (مبادئ الجبر الخطي),مختبر البرمجة في علوم البيانات (ع.ب112) - سابق دراسة,WRONG course
+27,ما هو المتطلب السابق لمساق مختبر تعلم الآلات؟,مساق تعلم الآلات (232ب.ع),تعلم الآلات (ع.ب230) - متزامن,wrong code; relation is CONCURRENT
+3|11|19,credit-hours questions,3 ساعات / 1 credit hour / 9 hours,not in the extracted text (hours column empty),cannot be verified from train.txt/val.txt

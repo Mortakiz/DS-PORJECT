@@ -1,0 +1,16 @@
+﻿course,english,sft_answer,plan_says,verdict
+أساسيات علوم البيانات والذكاء الاصطناعي,Data Science Fundamentals,لا يوجد (None),none,OK
+أساسيات قواعد البيانات,Database Fundamentals,لا يوجد (None),مقدمة في البرمجة الكينونية (ع أ112هـ ب) [prior_study],WRONG
+البرمجة في علوم البيانات,Programming in Data Science,لا يوجد (None),أساسيات علوم البيانات والذكاء الاصطناعي (ع.ب101) [prior_study]; مختبر أساسيات علوم البيانات (ع.ب102) [prior_or_concurrent],WRONG
+البيانات الكبيرة,Big Data,ع 221ب (Data Structures),أساسيات قواعد البيانات (ع أ221ع ب) [prior_study],WRONG
+التعلم العميق,Deep Learning,232ب.ع (Machine Learning),مختبر تعلم الآلات (ع.ب232) [prior_study],WRONG
+الممارسة المهنية في علم البيانات (1),Professional Practice 1,لا يوجد (None),none,OK
+تراكيب البيانات,Data Structures,مقدمة في البرمجة الكينونية (Intro to OOP),مقدمة في البرمجة الكينونية (ع أ112هـ ب) [prior_pass],OK
+تعزيز الصحة,Health Promotion,لا يوجد (None),none,OK
+تعلم الآلات,Machine Learning,مبادئ الجبر الخطي (Linear Algebra),مختبر البرمجة في علوم البيانات (ع.ب112) [prior_study],WRONG
+تفاضل و تكامل (1),Calculus 1,لا يوجد (None),none,OK
+مختبر تعلم الآلات,Machine Learning Lab,232ب.ع (Machine Learning),تعلم الآلات (ع.ب230) [concurrent],WRONG
+معالجة البيانات المرئية,Image Processing,لا يوجد (None),مختبر تعلم الآلات (ع.ب232) [prior_study],WRONG
+مقدمة في البرمجة الكينونية,Intro to OOP,مقدمة في البرمجة (Intro to Programming),مقدمة في البرمجة (ع أ101ع ح) [prior_pass],OK
+مهارات الاتصال وأخلاقيات المهنة,Communication Skills,لا يوجد (None),none,OK
+هندسة وتحليل البيانات,Data Engineering and Analysis,مختبر تعلم الآلات (Machine Learning Lab),مختبر تعلم الآلات (ع.ب232) [prior_study],OK
