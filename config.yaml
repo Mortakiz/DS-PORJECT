@@ -1,5 +1,4 @@
-model_name: "aubmindlab/aragpt2-base"
-
+# ---- Phase 2 keys (kept for train_cpt.py / train_sft.py) ----
 cpt_train_file: "data/cpt/train.txt"
 cpt_val_file: "data/cpt/val.txt"
 sft_data_file: "data/sft_pairs.json"
@@ -15,29 +14,28 @@ sft_epochs: 3
 sft_learning_rate: 0.00002
 sft_batch_size: 4
 
-# ---- Phase 3: LoRA / QLoRA / Unsloth / deployment (one section, same file) ----
-phase3:
-  model_name: Qwen/Qwen3-1.7B        # alt: HuggingFaceTB/SmolLM2-1.7B-Instruct (weak Arabic) -- see README
-  hf_org: DS-PROJECT
-  team: team                         # repos: DS-PROJECT/team-lora, team-qlora, team-gguf
-  seed: 42
-  sft_path: data/sft_extra.json      # plan-derived pairs (src/build_sft_from_plan.py); Phase 2 file kept untouched
-  test_path: SEED-TEST-CSV.csv       # resolved at root or tests/ automatically
-  val_fraction: 0.15
-  add_refusals: false                # true = also train on data/refusal_pairs.json (see README)
-  refusal_pairs: data/refusal_pairs.json
-  extra_pairs: null                  # optional additional pair files
-  max_length: 512
-  lora_r: 16
-  lora_alpha: 32
-  lora_dropout: 0.05
-  learning_rate: 2.0e-4
-  warmup_ratio: 0.10
-  per_device_batch_size: 2
-  grad_accum: 8                      # effective batch 16
-  epochs: 3
-  eval_steps: 25                     # auto-reduced when the run is short
-  max_new_tokens: 50                 # same cap as Phase 2
-  fewshot_k: 3
-  gguf_quant: Q4_K_M
-  ollama_model_name: team-model
+# ---- Phase 3 keys (read at top level by train_lora.py / train_unsloth.py / merge_and_convert.py / score_phase3.py) ----
+model_name: Qwen/Qwen3-1.7B
+hf_org: DS-PROJECT
+team: team
+seed: 42
+sft_path: data/sft_extra.json
+test_path: SEED-TEST-CSV.csv
+val_fraction: 0.15
+add_refusals: false
+refusal_pairs: data/refusal_pairs.json
+extra_pairs: null
+max_length: 512
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+learning_rate: 2.0e-4
+warmup_ratio: 0.10
+per_device_train_batch_size: 2
+gradient_accumulation_steps: 8
+num_train_epochs: 3
+eval_steps: 25
+max_new_tokens: 50
+fewshot_k: 3
+gguf_quant: Q4_K_M
+ollama_model_name: team-model
