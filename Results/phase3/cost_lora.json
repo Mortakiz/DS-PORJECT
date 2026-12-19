@@ -1,0 +1,28 @@
+{
+  "mode": "lora",
+  "model": "Qwen/Qwen3-1.7B",
+  "trainable_params": 17432576,
+  "total_params": 1738007552,
+  "trainable_pct": 1.003,
+  "peak_gpu_memory_gb": 3.603,
+  "mem_after_load_gb": 3.205,
+  "training_time_s": 106.5,
+  "adapter_size_mb": 77.45,
+  "best_val_loss": 0.13321778178215027,
+  "steps": 35,
+  "memory_estimate": {
+    "base_weights_gb": 3.2,
+    "adapter_state_gb": 0.26,
+    "logits_gb": 1.45,
+    "activations_gb": 0.18,
+    "estimated_peak_gb": 5.09,
+    "note": "Add ~0.5 GB CUDA context; compare with measured peak_gpu_memory_gb."
+  },
+  "seed": 42,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "lr": 0.0002,
+  "batch": 1,
+  "grad_accum": 4
+}

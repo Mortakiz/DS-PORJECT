@@ -1,0 +1,10 @@
+{
+  "name": "zero_shot",
+  "n": 30,
+  "accuracy_auto": 0.15,
+  "refusal_accuracy_auto": 0.3333333333333333,
+  "fewshot": 0,
+  "adapter": null,
+  "model": "Qwen/Qwen3-1.7B",
+  "max_new_tokens": 50
+}

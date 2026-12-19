@@ -1,0 +1,10 @@
+{
+  "name": "merged16",
+  "n": 30,
+  "accuracy_auto": 0.1,
+  "refusal_accuracy_auto": 0.0,
+  "fewshot": 0,
+  "adapter": null,
+  "model": "outputs/merged",
+  "max_new_tokens": 50
+}
